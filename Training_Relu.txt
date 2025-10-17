@@ -1,0 +1,44 @@
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_100004-npwderhy
+Syncing run relu-adam-bs64-lr0.001 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/npwderhy
+
+============================================================
+Training: relu-adam-bs64-lr0.001
+============================================================
+Epoch [  1/ 50] Train: 37.58% | Val: 52.91% | Best: 52.91%
+Epoch [ 10/ 50] Train: 82.51% | Val: 82.02% | Best: 82.02%
+Epoch [ 20/ 50] Train: 88.27% | Val: 86.96% | Best: 86.96%
+Epoch [ 30/ 50] Train: 92.73% | Val: 88.96% | Best: 88.96%
+Epoch [ 40/ 50] Train: 96.61% | Val: 90.68% | Best: 90.68%
+Epoch [ 50/ 50] Train: 98.09% | Val: 91.37% | Best: 91.59%
+
+✓ Complete! Best Val Acc: 91.59%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	██████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▃▄▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇███████████████
+train_loss	█▆▅▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▃▄▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇█████████████████
+val_loss	█▇▆▅▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	91.59
+epoch	50
+learning_rate	0
+train_acc	98.094
+train_loss	0.06101
+val_acc	91.37
+val_loss	0.34073
+
+View run relu-adam-bs64-lr0.001 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/npwderhy
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_100004-npwderhy/logs

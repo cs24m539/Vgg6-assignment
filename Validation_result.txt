@@ -1,0 +1,47 @@
+(dl_env) C:\Users\udhiy>python test.py --model_path best_model.pth
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe: can't open file 'C:\Users\udhiy\test.py': [Errno 2] No such file or directory
+
+(dl_env) C:\Users\udhiy>cd assignment1
+
+(dl_env) C:\Users\udhiy\assignment1>python test.py --model_path best_model.pth
+Using device: cpu
+
+Loading model from best_model.pth...
+
+Model Configuration:
+  activation: relu
+  optimizer: adam
+  batch_size: 64
+  epochs: 100
+  lr: 0.001
+  momentum: 0.9
+  weight_decay: 0.0005
+  seed: 42
+  num_workers: 2
+  no_wandb: False
+
+Testing model...
+C:\Users\udhiy\dl_env\lib\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+
+============================================================
+Overall Test Accuracy: 92.09%
+Correct predictions: 9209/10000
+============================================================
+
+Per-Class Accuracy:
+Class           Accuracy   Correct/Total
+---------------------------------------------
+airplane         93.90%     939/1000
+automobile       96.90%     969/1000
+bird             89.90%     899/1000
+cat              81.70%     817/1000
+deer             93.00%     930/1000
+dog              86.60%     866/1000
+frog             95.50%     955/1000
+horse            93.80%     938/1000
+ship             95.70%     957/1000
+truck            93.90%     939/1000
+
+Best performing class: automobile (96.90%)
+Worst performing class: cat (81.70%)

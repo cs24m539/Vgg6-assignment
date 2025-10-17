@@ -1,0 +1,1203 @@
+============================================================
+GPU Check
+============================================================
+CUDA available: True
+GPU: Tesla T4
+
+============================================================
+Login to W&B
+============================================================
+/usr/local/lib/python3.12/dist-packages/notebook/notebookapp.py:191: SyntaxWarning: invalid escape sequence '\/'
+  | |_| | '_ \/ _` / _` |  _/ -_)
+wandb: Logging into wandb.ai. (Learn how to deploy a W&B server locally: https://wandb.me/wandb-server)
+wandb: You can find your API key in your browser here: https://wandb.ai/authorize
+wandb: Paste an API key from your profile and hit enter: ··········
+wandb: WARNING If you're specifying your api key in code, ensure this code is not shared publicly.
+wandb: WARNING Consider setting the WANDB_API_KEY environment variable, or running `wandb login` from the command line.
+wandb: No netrc file found, creating one.
+wandb: Appending key for api.wandb.ai to your netrc file: /root/.netrc
+wandb: Currently logged in as: udhiyashankar (udhiyashankar-student) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+
+============================================================
+CHECKING COMPLETED EXPERIMENTS
+============================================================
+Note: Couldn't fetch completed runs. Will run all experiments.
+Error: Could not find project vgg6-cifar10
+
+============================================================
+STARTING 9 EXPERIMENTS
+============================================================
+
+############################################################
+# EXPERIMENT 1/9
+############################################################
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_075040-zsq35cqh
+Syncing run relu-adam-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/zsq35cqh
+
+============================================================
+Training: relu-adam-bs128-lr0.01
+============================================================
+100%|██████████| 170M/170M [00:04<00:00, 41.6MB/s]
+Epoch [  1/ 50] Train: 10.51% | Val: 12.48% | Best: 12.48%
+Epoch [ 10/ 50] Train: 46.50% | Val: 52.83% | Best: 52.83%
+Epoch [ 20/ 50] Train: 54.64% | Val: 53.86% | Best: 58.60%
+Epoch [ 30/ 50] Train: 58.95% | Val: 63.17% | Best: 63.17%
+Epoch [ 40/ 50] Train: 63.71% | Val: 66.09% | Best: 66.69%
+Epoch [ 50/ 50] Train: 66.18% | Val: 68.15% | Best: 68.18%
+
+✓ Complete! Best Val Acc: 68.18%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁
+train_acc	▁▂▂▃▄▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇██████████
+train_loss	█▇▆▅▄▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▂▄▄▅▅▆▆▆▆▆▆▆▆▆▇▇▇▆▇▇▆▇▇▇▇▇█▇██████████
+val_loss	██▆▅▅▄▄▃▃▃▃▃▃▃▂▃▂▃▂▃▂▂▃▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	68.18
+epoch	50
+learning_rate	0
+train_acc	66.184
+train_loss	0.96477
+val_acc	68.15
+val_loss	0.88957
+
+View run relu-adam-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/zsq35cqh
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_075040-zsq35cqh/logs
+
+############################################################
+# EXPERIMENT 2/9
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_080932-ogrgwvwv
+Syncing run tanh-adam-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/ogrgwvwv
+
+============================================================
+Training: tanh-adam-bs128-lr0.01
+============================================================
+Epoch [  1/ 50] Train: 16.71% | Val: 21.40% | Best: 21.40%
+Epoch [ 10/ 50] Train: 36.51% | Val: 37.86% | Best: 37.86%
+Epoch [ 20/ 50] Train: 52.35% | Val: 53.51% | Best: 54.68%
+Epoch [ 30/ 50] Train: 60.07% | Val: 65.67% | Best: 65.67%
+Epoch [ 40/ 50] Train: 67.97% | Val: 71.11% | Best: 71.11%
+Epoch [ 50/ 50] Train: 71.94% | Val: 74.13% | Best: 74.32%
+
+✓ Complete! Best Val Acc: 74.32%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇███
+learning_rate	██████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▁▂▂▂▃▃▃▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇███████
+train_loss	██▇▇▇▆▆▆▅▅▄▄▄▄▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+val_acc	▁▁▂▁▂▃▃▂▃▄▅▄▅▅▄▅▅▅▆▆▆▆▆▇▆▆▇▇▇▆▇▇████████
+val_loss	█▇█▇█▆▇▆▆▅▆▅▄▅▄▄▄▄▃▃▃▃▂▃▂▂▂▂▃▂▂▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	74.32
+epoch	50
+learning_rate	0
+train_acc	71.936
+train_loss	0.79856
+val_acc	74.13
+val_loss	0.74548
+
+View run tanh-adam-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/ogrgwvwv
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_080932-ogrgwvwv/logs
+
+############################################################
+# EXPERIMENT 3/9
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_082814-0e131r5w
+Syncing run silu-adam-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/0e131r5w
+
+============================================================
+Training: silu-adam-bs128-lr0.01
+============================================================
+Epoch [  1/ 50] Train: 16.55% | Val: 21.15% | Best: 21.15%
+Epoch [ 10/ 50] Train: 48.92% | Val: 51.90% | Best: 51.90%
+Epoch [ 20/ 50] Train: 55.71% | Val: 59.96% | Best: 59.96%
+Epoch [ 30/ 50] Train: 59.51% | Val: 62.28% | Best: 63.02%
+Epoch [ 40/ 50] Train: 64.99% | Val: 68.45% | Best: 68.45%
+Epoch [ 50/ 50] Train: 67.96% | Val: 70.32% | Best: 70.34%
+
+✓ Complete! Best Val Acc: 70.34%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▁▂▃▄▅▅▅▆▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇██████████
+train_loss	█▇▆▆▅▄▄▄▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+val_acc	▁▁▂▃▂▄▅▅▅▅▅▆▆▆▆▆▇▇▆▆▆▇▇▇▇▇▇▇████████████
+val_loss	█▇▆▆▇▅▄▄▄▄▅▃▃▃▃▄▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	70.34
+epoch	50
+learning_rate	0
+train_acc	67.962
+train_loss	0.90895
+val_acc	70.32
+val_loss	0.82687
+
+View run silu-adam-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/0e131r5w
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_082814-0e131r5w/logs
+
+############################################################
+# EXPERIMENT 4/9
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_084659-hp041e0g
+Syncing run gelu-adam-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/hp041e0g
+
+============================================================
+Training: gelu-adam-bs128-lr0.01
+============================================================
+Epoch [  1/ 50] Train: 16.51% | Val: 20.00% | Best: 20.00%
+Epoch [ 10/ 50] Train: 54.18% | Val: 51.56% | Best: 51.62%
+Epoch [ 20/ 50] Train: 61.04% | Val: 59.69% | Best: 63.01%
+Epoch [ 30/ 50] Train: 64.89% | Val: 66.40% | Best: 66.40%
+Epoch [ 40/ 50] Train: 68.56% | Val: 70.87% | Best: 70.87%
+Epoch [ 50/ 50] Train: 70.99% | Val: 72.57% | Best: 72.71%
+
+✓ Complete! Best Val Acc: 72.71%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▂▂▃▄▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇██████████
+train_loss	█▇▆▅▅▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▃▃▂▅▅▅▅▅▆▆▆▆▆▆▆▆▇▆▇▇▇▇▇▇▇▇▇███████████
+val_loss	█▇▆▆█▄▅▄▄▅▄▃▃▄▃▃▃▃▄▂▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	72.71
+epoch	50
+learning_rate	0
+train_acc	70.992
+train_loss	0.82416
+val_acc	72.57
+val_loss	0.77598
+
+View run gelu-adam-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/hp041e0g
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_084659-hp041e0g/logs
+
+############################################################
+# EXPERIMENT 5/9
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_090522-mvcotlmh
+Syncing run relu-sgd-bs128-lr0.1 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/mvcotlmh
+
+============================================================
+Training: relu-sgd-bs128-lr0.1
+============================================================
+Epoch [  1/ 50] Train: 33.38% | Val: 45.29% | Best: 45.29%
+Epoch [ 10/ 50] Train: 80.63% | Val: 78.84% | Best: 78.84%
+Epoch [ 20/ 50] Train: 88.24% | Val: 82.71% | Best: 84.69%
+Epoch [ 30/ 50] Train: 92.81% | Val: 83.94% | Best: 88.34%
+Epoch [ 40/ 50] Train: 95.80% | Val: 89.28% | Best: 89.94%
+Epoch [ 50/ 50] Train: 96.91% | Val: 90.68% | Best: 90.78%
+
+✓ Complete! Best Val Acc: 90.78%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▇▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▃▄▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇█████████████████
+train_loss	█▆▅▅▄▄▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▄▄▅▅▆▆▆▇▇▆▇▇▇▆▇▇▇▇▇██▇▇████████████████
+val_loss	█▆▆▅▄▄▄▃▃▂▃▂▂▃▂▂▂▂▂▂▁▁▂▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	90.78
+epoch	50
+learning_rate	0
+train_acc	96.91
+train_loss	0.08997
+val_acc	90.68
+val_loss	0.32591
+
+View run relu-sgd-bs128-lr0.1 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/mvcotlmh
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_090522-mvcotlmh/logs
+
+############################################################
+# EXPERIMENT 6/9
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_092351-7ramb5d5
+Syncing run relu-sgd_momentum-bs128-lr0.1 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/7ramb5d5
+
+============================================================
+Training: relu-sgd_momentum-bs128-lr0.1
+============================================================
+Epoch [  1/ 50] Train: 23.11% | Val: 27.37% | Best: 27.37%
+Epoch [ 10/ 50] Train: 79.52% | Val: 78.80% | Best: 78.80%
+Epoch [ 20/ 50] Train: 85.94% | Val: 84.33% | Best: 84.33%
+Epoch [ 30/ 50] Train: 90.63% | Val: 85.30% | Best: 87.66%
+Epoch [ 40/ 50] Train: 96.21% | Val: 90.76% | Best: 91.13%
+Epoch [ 50/ 50] Train: 98.93% | Val: 92.75% | Best: 92.80%
+
+✓ Complete! Best Val Acc: 92.80%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇██
+learning_rate	██████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▄▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇████████████
+train_loss	█▇▆▅▄▄▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▃▄▅▆▆▆▇▆▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇██▇▇███████████
+val_loss	█▆▆▅▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▁▂▂▂▁▁▂▂▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	92.8
+epoch	50
+learning_rate	0
+train_acc	98.926
+train_loss	0.03552
+val_acc	92.75
+val_loss	0.27708
+
+View run relu-sgd_momentum-bs128-lr0.1 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/7ramb5d5
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_092351-7ramb5d5/logs
+
+############################################################
+# EXPERIMENT 7/9
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_094153-embinkue
+Syncing run relu-rmsprop-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/embinkue
+
+============================================================
+Training: relu-rmsprop-bs128-lr0.01
+============================================================
+Epoch [  1/ 50] Train:  9.93% | Val: 10.00% | Best: 10.00%
+Epoch [ 10/ 50] Train: 10.02% | Val: 10.06% | Best: 12.38%
+Epoch [ 20/ 50] Train: 10.57% | Val:  9.89% | Best: 13.85%
+Epoch [ 30/ 50] Train: 14.60% | Val: 14.72% | Best: 14.72%
+Epoch [ 40/ 50] Train: 23.20% | Val: 10.39% | Best: 21.98%
+Epoch [ 50/ 50] Train: 69.31% | Val: 70.60% | Best: 70.60%
+
+✓ Complete! Best Val Acc: 70.60%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▇▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▄▄▅▇▇▇██
+train_loss	█▁▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▂▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▂▁▂▂▁▂▂▂▂▂▂▃▂▂▂▂▂▄▄▇▇▇██
+val_loss	▁▁▁▁▂▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	70.6
+epoch	50
+learning_rate	0
+train_acc	69.306
+train_loss	0.87922
+val_acc	70.6
+val_loss	0.82361
+
+View run relu-rmsprop-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/embinkue
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_094153-embinkue/logs
+
+############################################################
+# EXPERIMENT 8/9
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_100004-npwderhy
+Syncing run relu-adam-bs64-lr0.001 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/npwderhy
+
+============================================================
+Training: relu-adam-bs64-lr0.001
+============================================================
+Epoch [  1/ 50] Train: 37.58% | Val: 52.91% | Best: 52.91%
+Epoch [ 10/ 50] Train: 82.51% | Val: 82.02% | Best: 82.02%
+Epoch [ 20/ 50] Train: 88.27% | Val: 86.96% | Best: 86.96%
+Epoch [ 30/ 50] Train: 92.73% | Val: 88.96% | Best: 88.96%
+Epoch [ 40/ 50] Train: 96.61% | Val: 90.68% | Best: 90.68%
+Epoch [ 50/ 50] Train: 98.09% | Val: 91.37% | Best: 91.59%
+
+✓ Complete! Best Val Acc: 91.59%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	██████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▃▄▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇███████████████
+train_loss	█▆▅▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▃▄▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇█████████████████
+val_loss	█▇▆▅▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	91.59
+epoch	50
+learning_rate	0
+train_acc	98.094
+train_loss	0.06101
+val_acc	91.37
+val_loss	0.34073
+
+View run relu-adam-bs64-lr0.001 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/npwderhy
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_100004-npwderhy/logs
+
+############################################################
+# EXPERIMENT 9/9
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_102001-radn9v5y
+Syncing run relu-adam-bs256-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/radn9v5y
+
+============================================================
+Training: relu-adam-bs256-lr0.01
+============================================================
+Epoch [  1/ 50] Train: 15.17% | Val: 17.55% | Best: 17.55%
+Epoch [ 10/ 50] Train: 61.59% | Val: 55.22% | Best: 58.28%
+Epoch [ 20/ 50] Train: 71.00% | Val: 69.96% | Best: 69.96%
+Epoch [ 30/ 50] Train: 76.49% | Val: 72.30% | Best: 74.68%
+Epoch [ 40/ 50] Train: 81.13% | Val: 80.60% | Best: 80.60%
+Epoch [ 50/ 50] Train: 83.46% | Val: 82.59% | Best: 82.62%
+
+✓ Complete! Best Val Acc: 82.62%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	██████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▂▄▄▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇█████████████
+train_loss	█▆▆▅▅▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▂▃▄▄▅▅▅▆▆▆▆▅▆▆▇▇▇▆▇▇▇▇▇▇▇▇█▇██████████
+val_loss	█▇▇▆▅▅▄▄▄▃▄▃▄▄▄▃▃▂▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	82.62
+epoch	50
+learning_rate	0
+train_acc	83.464
+train_loss	0.50449
+val_acc	82.59
+val_loss	0.523
+
+View run relu-adam-bs256-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/radn9v5y
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_102001-radn9v5y/logs
+
+============================================================
+SESSION COMPLETE!
+============================================================
+ 1. relu     | adam         → 68.18%
+ 2. tanh     | adam         → 74.32%
+ 3. silu     | adam         → 70.34%
+ 4. gelu     | adam         → 72.71%
+ 5. relu     | sgd          → 90.78%
+ 6. relu     | sgd_momentum → 92.80%
+ 7. relu     | rmsprop      → 70.60%
+ 8. relu     | adam         → 91.59%
+ 9. relu     | adam         → 82.62%
+
+============================================================
+View all results at: https://wandb.ai
+============================================================
+
+============================================================
+GPU Check
+============================================================
+CUDA available: True
+GPU: Tesla T4
+
+============================================================
+Login to W&B
+============================================================
+/usr/local/lib/python3.12/dist-packages/notebook/notebookapp.py:191: SyntaxWarning: invalid escape sequence '\/'
+  | |_| | '_ \/ _` / _` |  _/ -_)
+wandb: Logging into wandb.ai. (Learn how to deploy a W&B server locally: https://wandb.me/wandb-server)
+wandb: You can find your API key in your browser here: https://wandb.ai/authorize
+wandb: Paste an API key from your profile and hit enter: ··········
+wandb: WARNING If you're specifying your api key in code, ensure this code is not shared publicly.
+wandb: WARNING Consider setting the WANDB_API_KEY environment variable, or running `wandb login` from the command line.
+wandb: No netrc file found, creating one.
+wandb: Appending key for api.wandb.ai to your netrc file: /root/.netrc
+wandb: Currently logged in as: udhiyashankar (udhiyashankar-student) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+
+============================================================
+CHECKING COMPLETED EXPERIMENTS
+============================================================
+Note: Couldn't fetch completed runs. Will run all experiments.
+Error: Could not find project vgg6-cifar10
+
+============================================================
+STARTING 14 EXPERIMENTS
+============================================================
+
+############################################################
+# EXPERIMENT 1/14
+############################################################
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_175901-i7qj41s8
+Syncing run relu-adam-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/i7qj41s8
+
+============================================================
+Training: relu-adam-bs128-lr0.01
+============================================================
+100%|██████████| 170M/170M [00:14<00:00, 11.9MB/s]
+Epoch [  1/ 50] Train: 10.51% | Val: 12.48% | Best: 12.48%
+Epoch [ 10/ 50] Train: 46.50% | Val: 52.83% | Best: 52.83%
+Epoch [ 20/ 50] Train: 54.64% | Val: 53.86% | Best: 58.60%
+Epoch [ 30/ 50] Train: 58.95% | Val: 63.17% | Best: 63.17%
+Epoch [ 40/ 50] Train: 63.71% | Val: 66.09% | Best: 66.69%
+Epoch [ 50/ 50] Train: 66.18% | Val: 68.15% | Best: 68.18%
+
+✓ Complete! Best Val Acc: 68.18%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇██
+learning_rate	██████▇▇▇▇▇▇▆▆▆▅▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▂▂▃▄▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇███████████
+train_loss	█▇▆▅▄▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▂▄▄▅▅▆▆▆▆▆▆▆▆▇▆▇▇▇▆▆▇▇▆▇▇▇▇███████████
+val_loss	██▆▅▅▄▄▃▃▄▃▃▃▃▃▃▃▂▃▂▃▂▂▃▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	68.18
+epoch	50
+learning_rate	0
+train_acc	66.184
+train_loss	0.96477
+val_acc	68.15
+val_loss	0.88957
+
+View run relu-adam-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/i7qj41s8
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_175901-i7qj41s8/logs
+
+############################################################
+# EXPERIMENT 2/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_181933-bg7o1sxg
+Syncing run relu-adagrad-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/bg7o1sxg
+
+============================================================
+Training: relu-adagrad-bs128-lr0.01
+============================================================
+Epoch [  1/ 50] Train: 10.51% | Val: 12.48% | Best: 12.48%
+Epoch [ 10/ 50] Train: 46.50% | Val: 52.83% | Best: 52.83%
+Epoch [ 20/ 50] Train: 54.64% | Val: 53.86% | Best: 58.60%
+Epoch [ 30/ 50] Train: 58.95% | Val: 63.17% | Best: 63.17%
+Epoch [ 40/ 50] Train: 63.71% | Val: 66.09% | Best: 66.69%
+Epoch [ 50/ 50] Train: 66.18% | Val: 68.15% | Best: 68.18%
+
+✓ Complete! Best Val Acc: 68.18%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁
+train_acc	▁▂▂▃▄▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇██████████
+train_loss	█▇▆▅▄▄▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▂▄▄▅▆▆▆▆▆▆▆▆▆▆▇▇▇▇▆▇▇▆▇▇▇▇▇███████████
+val_loss	██▆▅▅▄▄▃▃▃▃▃▃▃▃▃▃▂▃▂▃▂▂▃▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	68.18
+epoch	50
+learning_rate	0
+train_acc	66.184
+train_loss	0.96477
+val_acc	68.15
+val_loss	0.88957
+
+View run relu-adagrad-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/bg7o1sxg
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_181933-bg7o1sxg/logs
+
+############################################################
+# EXPERIMENT 3/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_183924-lzkfundi
+Syncing run relu-nadam-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/lzkfundi
+
+============================================================
+Training: relu-nadam-bs128-lr0.01
+============================================================
+Epoch [  1/ 50] Train: 10.51% | Val: 12.48% | Best: 12.48%
+Epoch [ 10/ 50] Train: 46.50% | Val: 52.83% | Best: 52.83%
+Epoch [ 20/ 50] Train: 54.64% | Val: 53.86% | Best: 58.60%
+Epoch [ 30/ 50] Train: 58.95% | Val: 63.17% | Best: 63.17%
+Epoch [ 40/ 50] Train: 63.71% | Val: 66.09% | Best: 66.69%
+Epoch [ 50/ 50] Train: 66.18% | Val: 68.15% | Best: 68.18%
+
+✓ Complete! Best Val Acc: 68.18%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▂▂▃▄▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇███████████
+train_loss	█▇▆▅▄▄▄▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▂▄▄▅▅▆▆▆▆▆▆▆▆▆▇▇▇▇▆▇▇▆▇▇▇▇▇███████████
+val_loss	██▆▅▅▄▃▃▃▄▃▃▃▃▃▃▂▃▂▃▂▂▃▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	68.18
+epoch	50
+learning_rate	0
+train_acc	66.184
+train_loss	0.96477
+val_acc	68.15
+val_loss	0.88957
+
+View run relu-nadam-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/lzkfundi
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_183924-lzkfundi/logs
+
+############################################################
+# EXPERIMENT 4/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_190014-fewtsdwz
+Syncing run relu-adam-bs128-lr0.1 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/fewtsdwz
+
+============================================================
+Training: relu-adam-bs128-lr0.1
+============================================================
+Epoch [  1/ 50] Train: 10.11% | Val: 10.00% | Best: 10.00%
+Epoch [ 10/ 50] Train:  9.72% | Val: 10.00% | Best: 10.00%
+Epoch [ 20/ 50] Train: 10.05% | Val: 10.00% | Best: 10.00%
+Epoch [ 30/ 50] Train: 10.05% | Val: 10.00% | Best: 10.00%
+Epoch [ 40/ 50] Train:  9.86% | Val: 10.00% | Best: 10.00%
+Epoch [ 50/ 50] Train:  9.94% | Val: 10.00% | Best: 10.00%
+
+✓ Complete! Best Val Acc: 10.00%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▇▃▇▇▅▂▇▆▂▆▃█▄▇▄▆▄▄▇█▆▄▆▆▃▇▆▅▅▇▅▄▄▆▃▁▃▃▃▅
+train_loss	█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_loss	▃▂▁▅▃▂▂▂▂▃▂▂▅▂▂█▁▁▂▂▂▁▂▂▂▁▁▂▂▁▂▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	10
+epoch	50
+learning_rate	0
+train_acc	9.94
+train_loss	2.3026
+val_acc	10
+val_loss	2.30258
+
+View run relu-adam-bs128-lr0.1 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/fewtsdwz
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_190014-fewtsdwz/logs
+
+############################################################
+# EXPERIMENT 5/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_191952-vhjqeifw
+Syncing run relu-adam-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/vhjqeifw
+
+============================================================
+Training: relu-adam-bs128-lr0.01
+============================================================
+Epoch [  1/ 25] Train: 10.51% | Val: 12.48% | Best: 12.48%
+Epoch [ 10/ 25] Train: 51.42% | Val: 53.51% | Best: 53.51%
+Epoch [ 20/ 25] Train: 62.73% | Val: 66.14% | Best: 66.14%
+
+✓ Complete! Best Val Acc: 67.67%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▂▂▂▂▃▃▃▄▄▄▅▅▅▅▆▆▆▇▇▇▇██
+learning_rate	████▇▇▇▆▆▆▅▅▄▄▃▃▃▂▂▂▁▁▁▁▁
+train_acc	▁▁▂▃▄▅▅▆▆▆▆▇▇▇▇▇▇████████
+train_loss	█▇▆▅▄▄▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁
+val_acc	▁▂▂▄▄▅▅▆▃▆▇▆▆▇▇▇▇████████
+val_loss	▇▆▆▄▄▃▃▃█▃▂▂▃▂▂▂▂▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	67.67
+epoch	25
+learning_rate	0
+train_acc	65.172
+train_loss	0.98886
+val_acc	67.67
+val_loss	0.90241
+
+View run relu-adam-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/vhjqeifw
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_191952-vhjqeifw/logs
+
+############################################################
+# EXPERIMENT 6/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_192934-dq5ru1df
+Syncing run relu-adam-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/dq5ru1df
+
+============================================================
+Training: relu-adam-bs128-lr0.01
+============================================================
+Epoch [  1/ 75] Train: 10.51% | Val: 12.48% | Best: 12.48%
+Epoch [ 10/ 75] Train: 48.11% | Val: 46.69% | Best: 52.56%
+Epoch [ 20/ 75] Train: 53.80% | Val: 54.43% | Best: 56.39%
+Epoch [ 30/ 75] Train: 57.90% | Val: 61.29% | Best: 61.29%
+Epoch [ 40/ 75] Train: 61.50% | Val: 63.35% | Best: 63.93%
+Epoch [ 50/ 75] Train: 64.90% | Val: 66.79% | Best: 66.79%
+Epoch [ 60/ 75] Train: 68.89% | Val: 70.35% | Best: 71.26%
+Epoch [ 70/ 75] Train: 72.18% | Val: 72.87% | Best: 72.87%
+
+✓ Complete! Best Val Acc: 73.43%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+learning_rate	████████▇▇▇▇▆▆▆▅▅▅▄▄▄▄▄▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁
+train_acc	▁▁▂▃▄▅▅▅▆▆▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇███████
+train_loss	█▇▆▅▅▄▄▄▄▄▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▂▄▅▅▅▆▄▅▅▆▅▆▆▆▆▆▆▇▆▇▇▆▇▇▇▇▇▇▇█████████
+val_loss	█▇▆▅▅▆▅▅▄▃▄▄▅▄▄▃▃▃▃▃▃▂▂▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	73.43
+epoch	75
+learning_rate	0
+train_acc	72.146
+train_loss	0.80076
+val_acc	73.43
+val_loss	0.75724
+
+View run relu-adam-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/dq5ru1df
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_192934-dq5ru1df/logs
+
+############################################################
+# EXPERIMENT 7/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_195907-k4w185mq
+Syncing run sigmoid-sgd_nesterov-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/k4w185mq
+
+============================================================
+Training: sigmoid-sgd_nesterov-bs128-lr0.01
+============================================================
+Epoch [  1/ 50] Train: 10.14% | Val: 10.00% | Best: 10.00%
+Epoch [ 10/ 50] Train: 26.40% | Val: 12.16% | Best: 23.09%
+Epoch [ 20/ 50] Train: 46.06% | Val: 34.03% | Best: 37.06%
+Epoch [ 30/ 50] Train: 55.59% | Val: 37.01% | Best: 51.05%
+Epoch [ 40/ 50] Train: 62.16% | Val: 33.40% | Best: 54.04%
+Epoch [ 50/ 50] Train: 64.83% | Val: 66.38% | Best: 66.44%
+
+✓ Complete! Best Val Acc: 66.44%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▆▆▆▅▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▁▁▂▂▃▃▃▃▃▄▄▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇██████████
+train_loss	███▆▆▅▅▅▅▅▄▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▁▁▂▂▁▃▁▁▁▁▄▂▂▂▄▃▆▃▄▄▆▆▄▅▃▄▅▆▃▆▄▆▅▆▇▇███
+val_loss	▄▄▄▄▄▆▃▅▆▇█▆▃▅▆▆▃▄▂▆▇▄▃▂▂▃▄▅▄▃█▅▃▄▃▃▁▁▁▁
+
+Run summary:
+
+best_val_acc	66.44
+epoch	50
+learning_rate	0
+train_acc	64.834
+train_loss	0.96428
+val_acc	66.38
+val_loss	0.9248
+
+View run sigmoid-sgd_nesterov-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/k4w185mq
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_195907-k4w185mq/logs
+
+############################################################
+# EXPERIMENT 8/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_201845-kb43412w
+Syncing run tanh-sgd_nesterov-bs64-lr0.1 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/kb43412w
+
+============================================================
+Training: tanh-sgd_nesterov-bs64-lr0.1
+============================================================
+Epoch [  1/ 50] Train: 14.66% | Val: 13.27% | Best: 13.27%
+Epoch [ 10/ 50] Train: 12.48% | Val: 14.32% | Best: 17.28%
+Epoch [ 20/ 50] Train: 15.03% | Val: 14.71% | Best: 21.87%
+Epoch [ 30/ 50] Train: 21.93% | Val: 23.31% | Best: 25.86%
+Epoch [ 40/ 50] Train: 54.87% | Val: 62.28% | Best: 62.28%
+Epoch [ 50/ 50] Train: 71.13% | Val: 73.44% | Best: 73.44%
+
+✓ Complete! Best Val Acc: 73.44%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	█████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▄▅▆▆▆▇▇▇████
+train_loss	▆█▇▇▇▆▇█▇█▆▆▆▆▆▅▄▄▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▁▂▁▁▁▁▂▁▂▂▁▂▁▁▂▂▂▂▁▂▂▃▂▄▃▄▅▅▅▆▇▆▇▇█████
+val_loss	▅█▆▄▅▆▃▃▄▄▄▅▄▄▃▃▃▂▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	73.44
+epoch	50
+learning_rate	0
+train_acc	71.134
+train_loss	0.82094
+val_acc	73.44
+val_loss	0.74838
+
+View run tanh-sgd_nesterov-bs64-lr0.1 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/kb43412w
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_201845-kb43412w/logs
+
+############################################################
+# EXPERIMENT 9/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_203947-e38vua05
+Syncing run silu-sgd_nesterov-bs256-lr0.001 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/e38vua05
+
+============================================================
+Training: silu-sgd_nesterov-bs256-lr0.001
+============================================================
+Epoch [  1/ 50] Train: 12.12% | Val: 15.59% | Best: 15.59%
+Epoch [ 10/ 50] Train: 44.39% | Val: 48.42% | Best: 48.42%
+Epoch [ 20/ 50] Train: 61.62% | Val: 62.95% | Best: 64.17%
+Epoch [ 30/ 50] Train: 67.32% | Val: 68.54% | Best: 69.14%
+Epoch [ 40/ 50] Train: 69.46% | Val: 70.94% | Best: 70.94%
+Epoch [ 50/ 50] Train: 69.91% | Val: 71.31% | Best: 71.47%
+
+✓ Complete! Best Val Acc: 71.47%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇██
+learning_rate	██████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▁▂▃▃▄▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇███████████████████
+train_loss	██▇▆▆▅▅▄▄▃▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▂▃▃▃▄▄▅▅▆▆▆▆▇▇▇▇▇▇▇▇███████████████████
+val_loss	██▇▆▅▅▄▄▄▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	71.47
+epoch	50
+learning_rate	0
+train_acc	69.906
+train_loss	0.83497
+val_acc	71.31
+val_loss	0.79338
+
+View run silu-sgd_nesterov-bs256-lr0.001 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/e38vua05
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_203947-e38vua05/logs
+
+############################################################
+# EXPERIMENT 10/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_205852-yi2pplzl
+Syncing run gelu-sgd_nesterov-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/yi2pplzl
+
+============================================================
+Training: gelu-sgd_nesterov-bs128-lr0.01
+============================================================
+Epoch [  1/ 75] Train: 35.68% | Val: 55.16% | Best: 55.16%
+Epoch [ 10/ 75] Train: 83.93% | Val: 83.13% | Best: 83.16%
+Epoch [ 20/ 75] Train: 90.31% | Val: 88.03% | Best: 88.03%
+Epoch [ 30/ 75] Train: 93.67% | Val: 88.87% | Best: 88.87%
+Epoch [ 40/ 75] Train: 96.03% | Val: 89.99% | Best: 89.99%
+Epoch [ 50/ 75] Train: 97.72% | Val: 90.50% | Best: 90.64%
+Epoch [ 60/ 75] Train: 99.00% | Val: 91.39% | Best: 91.39%
+Epoch [ 70/ 75] Train: 99.36% | Val: 91.63% | Best: 91.63%
+
+✓ Complete! Best Val Acc: 91.69%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▇▇▇▇▇▇████
+learning_rate	███████▇▇▇▇▇▆▆▆▅▅▅▅▄▄▄▃▃▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁
+train_acc	▁▅▅▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇████████████████████
+train_loss	█▇▇▆▆▅▅▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▁▃▄▄▆▆▇▆▇▇▇▇▇▇▇▇▇▇██████████████████████
+val_loss	█▆▆▄▅▂▃▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	91.69
+epoch	75
+learning_rate	0
+train_acc	99.336
+train_loss	0.02149
+val_acc	91.61
+val_loss	0.37834
+
+View run gelu-sgd_nesterov-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/yi2pplzl
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_205852-yi2pplzl/logs
+
+############################################################
+# EXPERIMENT 11/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_212812-oxqdrf1y
+Syncing run sigmoid-adagrad-bs256-lr0.001 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/oxqdrf1y
+
+============================================================
+Training: sigmoid-adagrad-bs256-lr0.001
+============================================================
+Epoch [  1/ 50] Train: 18.79% | Val: 19.85% | Best: 19.85%
+Epoch [ 10/ 50] Train: 36.44% | Val: 22.90% | Best: 26.33%
+Epoch [ 20/ 50] Train: 52.22% | Val: 43.01% | Best: 43.01%
+Epoch [ 30/ 50] Train: 63.17% | Val: 22.26% | Best: 54.38%
+Epoch [ 40/ 50] Train: 67.93% | Val: 44.73% | Best: 60.92%
+Epoch [ 50/ 50] Train: 69.91% | Val: 71.59% | Best: 71.62%
+
+✓ Complete! Best Val Acc: 71.62%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇███
+learning_rate	███████▇▇▇▇▇▆▆▆▅▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁
+train_acc	▁▁▂▂▂▃▃▃▄▄▄▄▄▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇██████████
+train_loss	█▇▇▇▇▆▆▅▅▅▅▅▅▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+val_acc	▂▂▃▁▃▁▂▂▃▂▃▁▁▃▁▅▃▆▅▃▂▃▄▃▂▅▅▆▂▂▇▆▅▆▆▆▇▇██
+val_loss	▃▃▃▄▃▄▄▃▃▅▃█▆▄▅▂▄▂▂▄▆▃▃▄▆▂▃▂▅▅▂▂▂▂▂▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	71.62
+epoch	50
+learning_rate	0
+train_acc	69.908
+train_loss	0.83649
+val_acc	71.59
+val_loss	0.78618
+
+View run sigmoid-adagrad-bs256-lr0.001 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/oxqdrf1y
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_212812-oxqdrf1y/logs
+
+############################################################
+# EXPERIMENT 12/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_214703-2tqskj2g
+Syncing run tanh-nadam-bs64-lr0.1 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/2tqskj2g
+
+============================================================
+Training: tanh-nadam-bs64-lr0.1
+============================================================
+Epoch [  1/ 25] Train: 10.32% | Val: 10.00% | Best: 10.00%
+Epoch [ 10/ 25] Train: 10.01% | Val: 10.00% | Best: 10.00%
+Epoch [ 20/ 25] Train: 14.55% | Val: 10.21% | Best: 15.43%
+
+✓ Complete! Best Val Acc: 56.50%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▂▂▂▂▃▃▃▄▄▄▅▅▅▅▆▆▆▇▇▇▇██
+learning_rate	████▇▇▇▆▆▆▅▅▄▄▃▃▃▂▂▂▁▁▁▁▁
+train_acc	▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▅▇█
+train_loss	███▇▇▇▆▆▆▅▅▄▄▄▃▃▂▂▂▂▂▂▁▁▁
+val_acc	▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▃▄▅▇█
+val_loss	▆▄▄▄▃█▄▄▃▃▃▃▂▃▃▂▂▂▁▂▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	56.5
+epoch	25
+learning_rate	0
+train_acc	49.484
+train_loss	1.39272
+val_acc	56.5
+val_loss	1.20432
+
+View run tanh-nadam-bs64-lr0.1 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/2tqskj2g
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_214703-2tqskj2g/logs
+
+############################################################
+# EXPERIMENT 13/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_215736-4kyhk5te
+Syncing run silu-rmsprop-bs128-lr0.01 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/4kyhk5te
+
+============================================================
+Training: silu-rmsprop-bs128-lr0.01
+============================================================
+Epoch [  1/ 75] Train: 10.11% | Val: 10.00% | Best: 10.00%
+Epoch [ 10/ 75] Train: 11.59% | Val: 10.00% | Best: 12.84%
+Epoch [ 20/ 75] Train: 10.14% | Val: 10.00% | Best: 12.84%
+Epoch [ 30/ 75] Train: 12.60% | Val: 19.22% | Best: 19.22%
+Epoch [ 40/ 75] Train: 10.08% | Val: 10.00% | Best: 19.22%
+Epoch [ 50/ 75] Train: 10.21% | Val: 10.00% | Best: 19.22%
+Epoch [ 60/ 75] Train: 13.33% | Val:  8.01% | Best: 19.22%
+Epoch [ 70/ 75] Train: 34.56% | Val: 23.88% | Best: 23.88%
+
+✓ Complete! Best Val Acc: 31.02%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▄▄▄▅▅▅▆▆▆▇▇▇▇▇▇███
+learning_rate	█████▇▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁
+train_acc	▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▁▁▁▁▁▁▁▂▁▁▁▁▁▁▂▁▃▅▆▇▇█
+train_loss	█▁▂▁▂▁▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+val_acc	▂▂▂▂▂▃▁▂▂▂▂▂▂▂▂▂▅▂▂▂▂▂▂▂▂▁▂▂▂▄▂▂▂▂▂▄▂▆▇█
+val_loss	▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	31.02
+epoch	75
+learning_rate	0
+train_acc	45.03
+train_loss	1.44863
+val_acc	30.83
+val_loss	1.89099
+
+View run silu-rmsprop-bs128-lr0.01 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/4kyhk5te
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_215736-4kyhk5te/logs
+
+############################################################
+# EXPERIMENT 14/14
+############################################################
+Tracking run with wandb version 0.22.2
+Run data is saved locally in /content/wandb/run-20251015_222651-soy4tdwp
+Syncing run gelu-adam-bs64-lr0.001 to Weights & Biases (docs)
+View project at https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+View run at https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/soy4tdwp
+
+============================================================
+Training: gelu-adam-bs64-lr0.001
+============================================================
+Epoch [  1/ 25] Train: 39.94% | Val: 55.50% | Best: 55.50%
+Epoch [ 10/ 25] Train: 83.92% | Val: 84.93% | Best: 84.93%
+Epoch [ 20/ 25] Train: 93.28% | Val: 89.78% | Best: 89.78%
+
+✓ Complete! Best Val Acc: 90.68%
+
+
+
+Run history:
+
+best_val_acc	▁
+epoch	▁▁▂▂▂▂▃▃▃▄▄▄▅▅▅▅▆▆▆▇▇▇▇██
+learning_rate	████▇▇▇▆▆▆▅▅▄▄▃▃▃▂▂▂▁▁▁▁▁
+train_acc	▁▃▄▅▅▆▆▆▆▇▇▇▇▇▇▇▇████████
+train_loss	█▆▅▄▄▄▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁
+val_acc	▁▃▄▄▅▆▆▆▆▇▇▇▇▇▇██████████
+val_loss	█▆▅▅▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+best_val_acc	90.68
+epoch	25
+learning_rate	0
+train_acc	95.396
+train_loss	0.13631
+val_acc	90.68
+val_loss	0.30749
+
+View run gelu-adam-bs64-lr0.001 at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10/runs/soy4tdwp
+View project at: https://wandb.ai/udhiyashankar-student/vgg6-cifar10
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20251015_222651-soy4tdwp/logs
+
+============================================================
+SESSION COMPLETE!
+============================================================
+ 1. relu     | adam         → 68.18%
+ 2. relu     | adagrad      → 68.18%
+ 3. relu     | nadam        → 68.18%
+ 4. relu     | adam         → 10.00%
+ 5. relu     | adam         → 67.67%
+ 6. relu     | adam         → 73.43%
+ 7. sigmoid  | sgd_nesterov → 66.44%
+ 8. tanh     | sgd_nesterov → 73.44%
+ 9. silu     | sgd_nesterov → 71.47%
+10. gelu     | sgd_nesterov → 91.69%
+11. sigmoid  | adagrad      → 71.62%
+12. tanh     | nadam        → 56.50%
+13. silu     | rmsprop      → 31.02%
+14. gelu     | adam         → 90.68%
+
+============================================================
+View all results at: https://wandb.ai
+============================================================
